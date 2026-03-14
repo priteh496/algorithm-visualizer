@@ -2,7 +2,9 @@
 
 An interactive educational website that brings algorithms to life through real-time animations. Watch sorting, searching, pathfinding, and graph traversal algorithms work — step by step.
 
-![Algorithm Visualizer](assets/preview.png)
+## Live Demo
+
+[Open Website](https://priteh496.github.io/algorithm-visualizer/)
 
 ---
 
